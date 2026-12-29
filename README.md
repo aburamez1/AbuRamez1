@@ -32,4 +32,3 @@ I design, build, and deploy complete end-to-end administrative and operational s
 ### 🚀 Featured Work
 - **[Portfolio](https://aburamez1.github.io/Portfolio/)** — Personal portfolio & live web presence.
 - **[Enterprise-Inventory-Branch-Sync](https://github.com/aburamez1/Enterprise-Inventory-Branch-Sync)** — Reference architecture for multi-branch inventory, POS & network failover (PostgreSQL + MikroTik).
-- **[Systems_Engineering](https://github.com/aburamez1/Systems_Engineering)** — Systems design, architecture & engineering work.
