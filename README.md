@@ -30,13 +30,6 @@ I design, build, and deploy complete end-to-end administrative and operational s
 ---
 
 ### 🚀 Featured Work
+- **[Portfolio](https://ramezmohamed0001-debug.github.io/Portfolio/)** — Personal portfolio & live web presence.
 - **[Enterprise-Inventory-Branch-Sync](https://github.com/ramezmohamed0001-debug/Enterprise-Inventory-Branch-Sync)** — Reference architecture for multi-branch inventory, POS & network failover (PostgreSQL + MikroTik).
-- **[Portfolio](https://github.com/ramezmohamed0001-debug/Portfolio)** — Personal portfolio & web presence.
 - **[Systems_Engineering](https://github.com/ramezmohamed0001-debug/Systems_Engineering)** — Systems design, architecture & engineering work.
-
----
-
-### 📊 GitHub Stats
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ramezmohamed0001-debug&show_icons=true&theme=dark&bg_color=0B0B0C&title_color=C5A059&icon_color=C5A059&text_color=C9D1D9&border_color=1E1E1E" height="165" />
-</div>
